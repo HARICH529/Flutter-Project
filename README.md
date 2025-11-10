@@ -1,16 +1,48 @@
-# weather_app
+Weather_App
 
 A new Flutter project.
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Project Summary:
+✅ Successfully Pushed Features:
 
-A few resources to get you started if this is your first Flutter project:
+📱 Interactive Weather App with Provider state management
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🌍 Automatic Location Detection using GPS/network location
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🎨 Attractive UI with gradient colors and modern design
+
+🌤️ 5-Day Weather Forecast with detailed information
+
+⚙️ Settings Screen for theme (light/dark) and temperature units (°C/°F)
+
+🔍 City Search functionality with filtering
+
+📍 Location Services integration
+
+🎯 Responsive Design optimized for mobile devices
+
+🎨 Visual Enhancements:
+
+Weather condition-based gradient backgrounds
+
+Colorful city selection cards
+
+Modern card designs with shadows and rounded corners
+
+Attractive color schemes for different weather conditions
+
+Smooth animations and transitions
+
+🏗️ Technical Architecture:
+
+Clean code structure with separate models, providers, services, and screens
+
+Provider pattern for state management
+
+SharedPreferences for persistent settings
+
+Location services with proper permissions
+
+Random weather data generation for demonstration
